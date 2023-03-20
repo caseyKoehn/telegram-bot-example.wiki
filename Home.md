@@ -5,7 +5,7 @@ Python Telepot Library
 
 Rclone with Google Drive (and other similar cloud storage)
 
-Ubuntu Headless Server
+Ubuntu Headless Server (Because I did this all on a Linode Ubuntu server through only SSH.)
 
 PM2 monitoring
 
