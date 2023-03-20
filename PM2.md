@@ -1,1 +1,6 @@
-PM2
+### Introduction
+[PM2](https://pm2.keymetrics.io/) is something I discovered quite recently and have been very impressed with. It is a "daemon process manager that will help you manage and keep your application online 24/7" and works with quite a variety of programming languages. Although focused on node.js, it works great with Python allowing you to keep multiple applications running, with the ability to restart them if there is a problem. You can also monitor them through their website although I will not be covering it in that much depth. I will basically help you get it up and running with a script. If you want more details go [here.](https://pm2.keymetrics.io/docs/usage/quick-start/)
+### Installation
+Installation is as easy as `npm install pm2 -g`. No setup is required unless you plan to use web monitoring.
+### Using PM2
+If you have set up your telegram bot like I showed you [here,](https://github.com/caseyKoehn/telegram-bot-example/wiki/Python-Telepot-Library-Installation-And-Example) then just simply navigate into the directory of that script or any python script you want to keep running, and enter `pm2 start <telepot-test>.py` where <telepot-test> is the name of the file you would like to run. It should complete without any errors. If you have any, it is mostly likely an error in your script. Make sure you can run it with `python3 <telepot-test>.py` and try again. After PM2 is running, you can view the logs with `pm2 logs`.
