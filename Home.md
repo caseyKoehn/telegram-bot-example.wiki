@@ -3,7 +3,7 @@ Welcome to the Telegram Bot Example Github. This software is meant to introduce 
 ### Teaches basic use of:
 Python Telepot Library
 
-Rclone with Google Drive (and other similar cloud storage)
+Rclone with Google Drive and Python (and other similar cloud storage)
 
 Ubuntu Headless Server (Because I did this all on a Linode Ubuntu server through only SSH.)
 
