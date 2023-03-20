@@ -1,5 +1,6 @@
-# Welcome to the Telegram Bot Example Github. This software is meant to introduce you to some of the following things.
-## Teaches basic use of:
+### Introduction
+Welcome to the Telegram Bot Example Github. This software is meant to introduce you to some of the following things.
+### Teaches basic use of:
 Python Telepot Library
 
 Rclone with Google Drive (and other similar cloud storage)
@@ -15,5 +16,5 @@ Forwarding messages your bot receives from other users to yourself
 File download from Telegram
 
 Many other Telepot uses
-## Fixes for rare problems you may come across:
+### Fixes for rare problems you may come across:
 Emojis in file path solution
