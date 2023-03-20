@@ -1,6 +1,6 @@
 ### Terminal or Command Line
 This tutorial is mostly using Linux terminal. Some commands will also work in Windows Command Prompt.
-## Setting Up A Bot With The BotFather
+### Setting Up A Bot With The BotFather
 If you have not yet set up a bot with the BotFather, please refer to [this page](https://blog.devgenius.io/how-to-set-up-your-telegram-bot-using-botfather-fd1896d68c02) for a very detailed setup explanation.
 ### Installing Python
 This tutorial does not cover how to install python3. You will also need pip3. Please refer to [this page](https://realpython.com/installing-python/) for instructions.
